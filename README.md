@@ -13,10 +13,10 @@
 
 <table>
   <tr>
-    <td align="center" width="25%"><h3>6.4분</h3><sub>한글 2,350자 폰트 한 벌 생성<br>로고체 · 목표 15분</sub></td>
-    <td align="center" width="25%"><h3>0.90 → 0.95</h3><sub>RAG 검색 Precision@5<br>한국사기꾼</sub></td>
-    <td align="center" width="25%"><h3>46.8MB → 4.1MB</h3><sub>온디바이스 모델 크기, 정확도 유지<br>Recipic</sub></td>
-    <td align="center" width="25%"><h3>우수상</h3><sub>2026 청년취업사관학교 해커톤<br>로고체</sub></td>
+    <td align="center" width="25%"><h3>6.4분</h3><sub>2,350자 폰트 생성<br>로고체</sub></td>
+    <td align="center" width="25%"><h3>0.90 → 0.95</h3><sub>검색 Precision@5<br>한국사기꾼</sub></td>
+    <td align="center" width="25%"><h3>46.8 → 4.1MB</h3><sub>온디바이스 모델 크기<br>Recipic</sub></td>
+    <td align="center" width="25%"><h3>우수상</h3><sub>청년취업사관학교 해커톤<br>로고체</sub></td>
   </tr>
 </table>
 
