@@ -1,10 +1,14 @@
-# 김용휘 · Young Hwi Kim
+<img width="100%" alt="김용휘 · Young Hwi Kim — AI Engineer 지망" src="https://capsule-render.vercel.app/api?type=waving&color=0:1B263B,100:415A77&height=200&section=header&text=%EA%B9%80%EC%9A%A9%ED%9C%98%20%C2%B7%20Young%20Hwi%20Kim&fontSize=44&fontColor=F5F0E6&fontAlignY=38&desc=AI%20Engineer%20%EC%A7%80%EB%A7%9D%20%E2%80%94%20%EB%AA%A8%EB%8D%B8%EC%9D%84%20%EC%84%9C%EB%B9%84%EC%8A%A4%EC%97%90%20%EC%98%AC%EB%A0%A4%20%EC%93%B0%EC%9D%B4%EB%8A%94%20%EB%8D%B0%EA%B9%8C%EC%A7%80&descSize=18&descAlignY=58&animation=fadeIn">
 
-**AI Engineer 지망** — 모델을 만드는 데서 끝내지 않고, 서비스에 올려 쓰이는 데까지 직접 만듭니다.
+<p align="center">
+  RAG 검색 품질 개선, 온디바이스 비전 모델 배포, 생성형 AI 서비스 기획·개발을 해 왔습니다.
+</p>
 
-RAG 검색 품질 개선, 온디바이스 비전 모델 배포, 생성형 AI 서비스 기획·개발을 해 왔습니다.
-
-📫 [rladydgnj@gmail.com](mailto:rladydgnj@gmail.com)
+<p align="center">
+  <a href="mailto:rladydgnj@gmail.com"><img alt="이메일 rladydgnj@gmail.com" src="https://img.shields.io/badge/rladydgnj@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://solved.ac/profile/poongbit"><img alt="solved.ac 프로필 poongbit" src="https://img.shields.io/badge/solved.ac-poongbit-17CE3A?style=flat-square"></a>
+  <a href="https://github.com/poongbit/BaekJoonCodingTest"><img alt="알고리즘 풀이 저장소" src="https://img.shields.io/badge/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98_%ED%92%80%EC%9D%B4-BaekJoonCodingTest-1B263B?style=flat-square&logo=github&logoColor=white"></a>
+</p>
 
 ## 대표 프로젝트
 
@@ -67,8 +71,25 @@ RAG 검색 품질 개선, 온디바이스 비전 모델 배포, 생성형 AI 서
 
 ## 기술
 
-- **주력**: Python · RAG(Azure AI Search, Azure OpenAI) · TensorFlow Lite 온디바이스 배포
-- **사용 경험**: FastAPI · Flask · LangGraph · Flutter(Dart) · TypeScript(Next.js) · Azure Custom Vision · YOLOv5
+**주력**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-1B263B?style=flat-square)
+![Azure AI Search](https://img.shields.io/badge/Azure_AI_Search-0078D4?style=flat-square)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square)
+![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
+**사용 경험**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Azure Custom Vision](https://img.shields.io/badge/Azure_Custom_Vision-0078D4?style=flat-square)
+![YOLOv5](https://img.shields.io/badge/YOLOv5-111F68?style=flat-square)
 
 ## 교육 · 자격
 
@@ -83,3 +104,5 @@ RAG 검색 품질 개선, 온디바이스 비전 모델 배포, 생성형 AI 서
 [![solved.ac](https://mazassumnida.wtf/api/v2/generate_badge?boj=poongbit)](https://solved.ac/profile/poongbit)
 
 풀이 기록: [BaekJoonCodingTest](https://github.com/poongbit/BaekJoonCodingTest) — solved.ac 통계가 자동으로 갱신됩니다.
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:1B263B,100:415A77&height=110&section=footer">
