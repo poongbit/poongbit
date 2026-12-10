@@ -10,28 +10,28 @@
     <td width="50%" valign="top">
       <a href="https://github.com/poongbit/logoche"><img src="assets/logoche-sign.jpg" alt="로고체로 만든 폰트를 간판에 얹은 화면"></a><br>
       <b><a href="https://github.com/poongbit/logoche">로고체</a></b> <sub>2026 · 해커톤 우수상</sub><br>
-      로고 한 장으로 한글 폰트 2,350자를 <b>6.4분</b>에 생성
+      로고 한 장으로 한글 폰트 2,350자를 <b>6.4분</b>에 생성<br>
+      <img alt="Next.js" src="https://img.shields.io/badge/Next.js-123F33?style=flat-square&logo=nextdotjs&logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-123F33?style=flat-square&logo=fastapi&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-123F33?style=flat-square&logo=opencv&logoColor=white"> <img alt="AWS EC2" src="https://img.shields.io/badge/AWS_EC2-123F33?style=flat-square">
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ms-project2nd"><img src="assets/hansagikkun.jpg" alt="한국사기꾼의 문제 생성 화면"></a><br>
       <b><a href="https://github.com/ms-project2nd">한국사기꾼</a></b> <sub>2025 · 팀장</sub><br>
-      RAG 검색 재설계로 Precision@5 <b>0.90 → 0.95</b>
+      RAG 검색 재설계로 Precision@5 <b>0.90 → 0.95</b><br>
+      <img alt="Azure OpenAI" src="https://img.shields.io/badge/Azure_OpenAI-123F33?style=flat-square"> <img alt="Azure AI Search" src="https://img.shields.io/badge/Azure_AI_Search-123F33?style=flat-square"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-123F33?style=flat-square&logo=fastapi&logoColor=white">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/poongbit/Recipic_final_presentation"><img src="assets/recipic-screens.jpg" alt="Recipic 앱 화면"></a><br>
       <b><a href="https://github.com/poongbit/Recipic_final_presentation">Recipic</a></b> <sub>2024 · 팀장</sub><br>
-      스마트폰 안에서 식재료 15종 인식, 정확도 <b>92%</b>
+      스마트폰 안에서 식재료 15종 인식, 정확도 <b>92%</b><br>
+      <img alt="Flutter" src="https://img.shields.io/badge/Flutter-123F33?style=flat-square&logo=flutter&logoColor=white"> <img alt="TensorFlow Lite" src="https://img.shields.io/badge/TensorFlow_Lite-123F33?style=flat-square&logo=tensorflow&logoColor=white"> <img alt="EfficientNet-Lite" src="https://img.shields.io/badge/EfficientNet--Lite-123F33?style=flat-square">
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/wasseobi/seobi-frontend"><img src="assets/seobi-screens.jpg" alt="Seobi 앱 화면"></a><br>
       <b><a href="https://github.com/wasseobi/seobi-frontend">Seobi</a></b> <sub>2025 · 앱 담당</sub><br>
-      AI 비서 앱의 Flutter 화면 구현
+      AI 비서 앱의 Flutter 화면 구현<br>
+      <img alt="Flutter" src="https://img.shields.io/badge/Flutter-123F33?style=flat-square&logo=flutter&logoColor=white"> <img alt="Dart" src="https://img.shields.io/badge/Dart-123F33?style=flat-square&logo=dart&logoColor=white">
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <sub>Python · TypeScript · Next.js · FastAPI · Azure OpenAI · Azure AI Search · PyTorch · OpenCV · AWS EC2 · GitHub Actions</sub>
-</p>
